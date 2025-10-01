@@ -1,6 +1,6 @@
 # TanStack Query Learning Project (React + Vite)
 
-> This project is a hands-on playground for learning and experimenting with [TanStack Query](https://tanstack.com/query/latest) (formerly React Query) in a React app bootstrapped with Vite.
+> This project is a hands-on playground  for learning and experimenting with [TanStack Query](https://tanstack.com/query/latest) (formerly React Query) in a React app bootstrapped with Vite.
 
 ## 🚀 Introduction
 
