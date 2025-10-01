@@ -1,0 +1,27 @@
+.navbar {
+  background: #222;
+  padding: 0.75rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.navbar-logo,
+.navbar-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.navbar-logo:hover,
+.navbar-link:hover {
+  background: #444;
+}
